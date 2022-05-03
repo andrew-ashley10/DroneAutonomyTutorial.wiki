@@ -25,7 +25,7 @@ Allows you to easily send commands and receive video from the drone. Can be easi
 Basic PID controller - `pip install simple-pid`.
 
 ### [Tensorflow](https://www.tensorflow.org/install/pip):
-This code works with Tensorflow 1.15. It might work with Tensorflow 2 but you would need to make some modifications both in my script and the posenet python code.
+This code works with Tensorflow 1.15. It might work with Tensorflow 2 but you would need to make some modifications both in my script and the posenet python code. If you do use Tensorflow 1.15, keep in mind it is only compatible with Python 3.7 and older (including Python 2 I think).
 
 ### [Posenet-Python](https://github.com/rwightman/posenet-python):
 For pose detection, I use this python port (made by [rwightman](https://github.com/rwightman) of the Tensorflow.js Posenet models created by Google. The models and code are already included here so it should work as long as you have Tensorflow set up properly.
