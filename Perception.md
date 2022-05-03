@@ -53,7 +53,9 @@ To start the script, run `track_person.py` with admin privileges (sudo). The aut
 
 # Octomap Occupancy Grid Generation
 ## How it works:
-For the planning stack, we need to take in information from the world from a sensor such as a camera. A stereo camera like the RealSense D435 uses [disparity matching](https://johnwlambert.github.io/stereo/) to determine how far away each pixel in an image is. Knowing this information, it creates a realistic-looking pointcloud of the environment directly in front of it LIKE SHOWN BELOW (PICTURE).
+For the planning stack, we need to take in information from the world from a sensor such as a camera. A stereo camera like the RealSense D435 uses [disparity matching](https://johnwlambert.github.io/stereo/) to determine how far away each pixel in an image is. Knowing this information, it creates a realistic-looking pointcloud of the environment directly in front of it like shown below.
+
+![Screenshot from 2022-05-03 17-03-55](https://user-images.githubusercontent.com/36255112/166565995-1a4b980d-134b-4268-a28f-d852d45dfc30.png)
 
 However, as you can see above, this modality has a couple problems:
 * The points are noisy - this is worsened when you think about the fact that this is constantly running in real time.
