@@ -47,7 +47,9 @@ Component can be found [here](https://usa.banggood.com/HolyBro-Pixhawk-4-M8N-GPS
 
 ## Monocular Color Camera
 
-The 8-megapixel Raspberry Pi camera will be used for the subject tracking portion of this example due to its proprietary camera interface that is optimized for this camera and computer pairing.  The image from the camera will be analyzed using computer vision algorithms, like the HOGDescriptor described in 5.4.2. This will enable the flight controller to decide on how to accurately drive the motors so that the object can be tracked.
+The 8-megapixel Raspberry Pi camera will be used for the subject tracking portion of this example due to its proprietary camera interface that is optimized for this camera and computer pairing.  The image from the camera will be analyzed using computer vision algorithms, like those described [here]. LINK TO OTHER PAGE
+
+Component can be found [here](https://www.raspberrypi.com/products/camera-module-v2/)
 
 ## Stereo Camera
 
