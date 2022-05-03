@@ -72,6 +72,7 @@ The Pixracer R15 is compatible with both the Ardupilot and Px4 autopilot systems
 ## PX4
 [PX4 Docs](https://docs.px4.io/master/en/development/development.html)
 
+Installation instructions and setup [here](https://docs.px4.io/master/en/dev_setup/config_initial.html)
 
 ## Ardupilot
 [Ardupilot Docs](https://ardupilot.org/)
