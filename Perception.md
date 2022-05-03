@@ -43,4 +43,4 @@ To start the script, run `track_person.py` with admin privileges. The automatic 
 There are two main processes happening: receiving and processing video input, and sending commands back to the drone. The input is processed to predict the key points of your body, which are used to calculate the error passed into the PID controllers. The location of your nose is used to calculate the error for yaw and vertical movement, and the distance between your shoulders and hips are used to calculate the error for forwards/backwards movement. Commands are then sent back to the drone based on the PID outputs.
 
 
-#Octomap Occupancy Grid Generation
+# Octomap Occupancy Grid Generation
