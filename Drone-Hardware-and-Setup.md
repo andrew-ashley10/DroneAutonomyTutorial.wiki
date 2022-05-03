@@ -5,6 +5,8 @@
 
 The Pixracer R15 flight controller was chosen for this example because of its small size and large feature set. While the component is quite expensive ($200), the board has built in Wi-Fi which allows the operator to quickly change parameters and monitor the drone's state. It also has redundant IMU’s, a barometer, a magnometer, and interfaces for both the UART and I2C protocols allowing the connection of many other pieces of hardware. This flight controller runs the PX4 firmware which is compatible with essential packages for the project.
 
+Component can be found [here](https://store.mrobotics.io/product-p/auav-pxrcr-r15-mr.htm)
+
 ## Flight Computer
 
 The Raspberry Pi 4 with 4 GB of RAM was chosen for its processing power to size ratio and its higher than standard RAM configuration which was necessary for computer vision and control applications. 
