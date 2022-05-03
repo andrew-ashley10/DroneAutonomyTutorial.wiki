@@ -53,6 +53,7 @@ The 8-megapixel Raspberry Pi camera will be used for the subject tracking portio
 
 ## Frame
 
+The frame choice for building a small-form factor test platform like the one in this example can be relatively arbitrary. A 6" Dead Cat style racing drone frame was used as the structural base for the vehicle and was further modified with 3D-Printed parts to allow the frame to be compatible with the autonomy hardware.
 
 # Autopilot Firmware
 
