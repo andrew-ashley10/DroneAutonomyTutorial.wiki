@@ -91,5 +91,12 @@ Here are some helpful links for that:
 * https://ramith.fyi/setting-up-raspberry-pi-4-with-ubuntu-20-04-ros-intel-realsense/
 
 ## Usage
+Note: Don't forget to source your ROS installation if you haven't already!
+
+Open one terminal window and run `roslaunch realsense2_camera rs_camera.launch filters:=pointcloud` . This will bring up the realsense in ROS. After running this, you should be able to open Rviz and see the pointcloud if you switch to `camera_link` frame and add the `/camera/depth/color/points` topic. It should look similar to the pointcloud picture from earlier.
+
+Now open another terminal and `roslaunch realsense_octomap.launch` to launch an octomap that subscribes to the realsense pointcloud. You should then be able to visualize a bunch of topic calculated by Octomap (the one from the picture above is from `/occupied_cells_vis_array`).
 
 You can try to improve the performance by adding parameters from [here](http://wiki.ros.org/octomap_server) to the launch file and messing around with them.
+
+Note: When running on a Pi, I ran into a problem where color wouldn't work. I circumvented this by opening an rqt gui via `rosrun rqt_configure rqt_configure` and messing around with the "stream" parameter until it worked.
