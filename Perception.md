@@ -62,7 +62,25 @@ However, as you can see above, this modality has a couple problems:
 That's where octomap comes in. An in-depth explanation can be found [here](https://ros-developer.com/2017/11/27/octomap-explanierend/), but in essence it solves both of our problems. It reduces the resolution into a cleaner "voxel grid", where each voxel is a cube of specified size. All points within a given voxel are mapped into that voxel. Octomap deals with noise by using a probabalistic approach that accumulates points over time. In other words, a single point won't cause its voxel to become occupied but rather multiple hits are required. The result of this is SHOWN BELOW (PICTURE).
 
 ## Requirements/Setup
-One-liner to install all the Octomap stuff: `sudo apt-get install ros-<version>-octomap ros-<version>-octomap-server ros-<version>-octomap-mapping ros-<version>-octomap-ros ros-<version>-octomap-msgs` where version is replaced with your ROS version (e.g. noetic). Links can also be found below:
+### Octomap
+One-liner to install all the Octomap stuff: `sudo apt-get install ros-<version>-octomap ros-<version>-octomap-server ros-<version>-octomap-mapping ros-<version>-octomap-ros ros-<version>-octomap-msgs` where version is replaced with your ROS version (e.g. noetic). 
+
+Links can also be found below:
 * [Octomap](https://wiki.ros.org/octomap)
 * [Octomap_server](https://wiki.ros.org/octomap_server)
 * [Octomap_mapping](https://wiki.ros.org/octomap_mapping)
+
+### Realsense
+This is only required if using Realsense pointcloud. Any other sensor will work as long as it can publish a `PointCloud2` topic. If you choose to use another sensor, make sure to modify the launch file provided here.
+
+The easiest way to setup the realsense with ROS is through [these instructions](https://github.com/IntelRealSense/realsense-ros) following method 1 or 2. If you have done this, and it still isn't working, you might also have to follow [these instructions](https://github.com/IntelRealSense/librealsense/blob/development/doc/distribution_linux.md).
+
+If using a Raspberry Pi, you will have to build the realsense packages from source.
+Here are some helpful links for that:
+* https://dev.intelrealsense.com/docs/compiling-librealsense-for-linux-ubuntu-guide
+* https://github.com/IntelRealSense/librealsense/blob/master/doc/installation_raspbian.md
+* https://ramith.fyi/setting-up-raspberry-pi-4-with-ubuntu-20-04-ros-intel-realsense/
+
+## Usage
+
+You can try to improve the performance by adding parameters from [here](http://wiki.ros.org/octomap_server) to the launch file and messing around with them.
