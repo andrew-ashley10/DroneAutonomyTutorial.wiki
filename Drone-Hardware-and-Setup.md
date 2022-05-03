@@ -65,6 +65,10 @@ Specs and component can be found [here](https://www.bhphotovideo.com/c/product/1
 
 The frame choice for building a small-form factor test platform like the one in this example can be relatively arbitrary. A 6" Dead Cat style racing drone frame was used as the structural base for the vehicle and was further modified with 3D-Printed parts to allow the frame to be compatible with the autonomy hardware.
 
+#Assembly Resources
+If this is your first time building a drone from scratch, please follow these links for more information. 
+
+
 # Autopilot Firmware
 
 The Pixracer R15 is compatible with both the Ardupilot and Px4 autopilot systems. These two firmware solutions are the industry standard for open development on aerial platforms. This firmware allows developers to send commands over the Mavlink communication protocol from an offboard computer to monitor system status, send control commands, or execute waypoint following among many other features. The choice between the two autopilots is a contentious one, but due to some previously experienced problems with Ardupilot, PX4 was chosen. 
@@ -72,7 +76,23 @@ The Pixracer R15 is compatible with both the Ardupilot and Px4 autopilot systems
 ## PX4
 [PX4 Docs](https://docs.px4.io/master/en/development/development.html)
 
+## Example Wiring
+![grau_setup_pixracer_bottom 18025449](https://user-images.githubusercontent.com/71530565/166504159-0b59cb2a-f19e-4e6a-8b15-b7be67f20ca7.jpg)
+![grau_setup_pixracer_top 140c229c](https://user-images.githubusercontent.com/71530565/166504166-0f48a0f2-6722-4584-8164-c2983981ee6d.jpg)
+
+
+
+
+
+
+
+While this diagram does not show the exact components, it gives a good idea of how the whole drone system will be connected. The main difference between this diagram and the drone built for this tutorial is the use of a different PDB that does not supply direct power to the flight controller. Instead, the power module that is included with the Pixracer r15 is used for power. 
+
+
 Installation instructions and setup [here](https://docs.px4.io/master/en/dev_setup/config_initial.html)
+
+
+
 
 ## Ardupilot
 [Ardupilot Docs](https://ardupilot.org/)
