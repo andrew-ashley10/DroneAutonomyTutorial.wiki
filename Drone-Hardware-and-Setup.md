@@ -1,7 +1,7 @@
 # Drone Hardware 
 
 ## Flight Controller
-![image](https://drive.google.com/file/d/1SWaVBrGqTL49HEeH5rDojojUMq25kKXI/view?usp=sharing)
+![](https://drive.google.com/file/d/1SWaVBrGqTL49HEeH5rDojojUMq25kKXI/view?usp=sharing)
 
 The Pixracer R15 flight controller was chosen for this example because of its small size and large feature set. While the component is quite expensive ($200), the board has built in Wi-Fi which allows the operator to quickly change parameters and monitor the drone's state. It also has redundant IMU’s, a barometer, a magnometer, and interfaces for both the UART and I2C protocols allowing the connection of many other pieces of hardware. This flight controller runs the PX4 firmware which is compatible with essential packages for the project.
 
@@ -59,7 +59,12 @@ The frame choice for building a small-form factor test platform like the one in 
 
 # Autopilot Firmware
 
+The Pixracer R15 is compatible with both the Ardupilot and Px4 autopilot systems. These two firmware solutions are the industry standard for open development on aerial platforms. This firmware allows developers to send commands over the Mavlink communication protocol from an offboard computer to monitor system status, send control commands, or execute waypoint following among many other features. The choice between the two autopilots is a contentious one, but due to some previously experienced problems with Ardupilot, PX4 was chosen. 
+
 ## PX4
+[PX4 Docs](https://docs.px4.io/master/en/development/development.html)
+
 
 ## Ardupilot
+[Ardupilot Docs](https://ardupilot.org/)
 
