@@ -1,6 +1,5 @@
 # Drone Hardware 
 
-
 ## Flight Controller
 
 ## Flight Computer
@@ -11,11 +10,11 @@
 
 ## Receiver and Transmitter
 
-##Electronic Speed Controllers(ESCs)
+## Electronic Speed Controllers(ESCs)
 
-##GPS Module
+## GPS Module
 
-##Stereo Camera
+## Stereo Camera
 
 ## Frame
 
