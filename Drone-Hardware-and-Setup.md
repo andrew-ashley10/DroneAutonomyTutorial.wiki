@@ -55,6 +55,8 @@ Component can be found [here](https://www.raspberrypi.com/products/camera-module
 
 ## Stereo Camera
 
+![intel_82635d435idk5p_realsense_depth_camera_d435i_1566996660_1495418](https://user-images.githubusercontent.com/71530565/166500716-f4c87d96-eb8b-4988-bbcd-651d8d4b7e53.jpg)
+
 The Intel RealSense Depth Camera D435i was chosen as the main input to the perception stack described later on this wiki. 
 
 Specs and component can be found [here](https://www.bhphotovideo.com/c/product/1495418-REG/intel_82635d435idk5p_realsense_depth_camera_d435i.html/?ap=y&ap=y&smp=y&smp=y&lsft=BI%3A514&gclid=Cj0KCQjwpcOTBhCZARIsAEAYLuW1PLUjcx2mDtFJW0a0FQNIverGNA-cOIoK-tIDjAg_F1_AHUcwBmwaArxIEALw_wcB)
