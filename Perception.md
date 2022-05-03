@@ -61,7 +61,9 @@ However, as you can see above, this modality has a couple problems:
 * The points are noisy - this is worsened when you think about the fact that this is constantly running in real time.
 * The resolution is high - planning at too high of a resolution is unnecessary, as the drone is only so small, and also takes up too much time.
 
-That's where octomap comes in. An in-depth explanation can be found [here](https://ros-developer.com/2017/11/27/octomap-explanierend/), but in essence it solves both of our problems. It reduces the resolution into a cleaner "voxel grid", where each voxel is a cube of specified size. All points within a given voxel are mapped into that voxel. Octomap deals with noise by using a probabalistic approach that accumulates points over time. In other words, a single point won't cause its voxel to become occupied but rather multiple hits are required. The result of this is SHOWN BELOW (PICTURE).
+That's where octomap comes in. An in-depth explanation can be found [here](https://ros-developer.com/2017/11/27/octomap-explanierend/), but in essence it solves both of our problems. It reduces the resolution into a cleaner "voxel grid", where each voxel is a cube of specified size. All points within a given voxel are mapped into that voxel. Octomap deals with noise by using a probabalistic approach that accumulates points over time. In other words, a single point won't cause its voxel to become occupied but rather multiple hits are required. The result of this is shown below.
+
+![Screenshot from 2022-05-03 17-17-12](https://user-images.githubusercontent.com/36255112/166568332-8207d97b-cf4c-468f-b6a6-9c422f0d3e48.png)
 
 ## Requirements/Setup
 ### Octomap
