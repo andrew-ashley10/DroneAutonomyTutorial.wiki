@@ -52,4 +52,17 @@ To start the script, run `track_person.py` with admin privileges (sudo). The aut
 
 
 # Octomap Occupancy Grid Generation
+## How it works:
+For the planning stack, we need to take in information from the world from a sensor such as a camera. A stereo camera like the RealSense D435 uses [disparity matching](https://johnwlambert.github.io/stereo/) to determine how far away each pixel in an image is. Knowing this information, it creates a realistic-looking pointcloud of the environment directly in front of it LIKE SHOWN BELOW (PICTURE).
 
+However, as you can see above, this modality has a couple problems:
+* The points are noisy - this is worsened when you think about the fact that this is constantly running in real time.
+* The resolution is high - planning at too high of a resolution is unnecessary, as the drone is only so small, and also takes up too much time.
+
+That's where octomap comes in. An in-depth explanation can be found [here](https://ros-developer.com/2017/11/27/octomap-explanierend/), but in essence it solves both of our problems. It reduces the resolution into a cleaner "voxel grid", where each voxel is a cube of specified size. All points within a given voxel are mapped into that voxel. Octomap deals with noise by using a probabalistic approach that accumulates points over time. In other words, a single point won't cause its voxel to become occupied but rather multiple hits are required. The result of this is SHOWN BELOW (PICTURE).
+
+## Requirements/Setup
+One-liner to install all the Octomap stuff: `sudo apt-get install ros-<version>-octomap ros-<version>-octomap-server ros-<version>-octomap-mapping ros-<version>-octomap-ros ros-<version>-octomap-msgs` where version is replaced with your ROS version (e.g. noetic). Links can also be found below:
+* [Octomap](https://wiki.ros.org/octomap)
+* [Octomap_server](https://wiki.ros.org/octomap_server)
+* [Octomap_mapping](https://wiki.ros.org/octomap_mapping)
