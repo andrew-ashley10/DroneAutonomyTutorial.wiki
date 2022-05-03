@@ -5,7 +5,9 @@ Currently, it is setup to work with the [Tello](https://store.dji.com/product/te
 
 ## How it works:
 There are two main processes happening: receiving and processing video input, and sending commands back to the drone. The input is processed to predict the key points of your body using [Posenet](https://blog.tensorflow.org/2018/05/real-time-human-pose-estimation-in.html). These keypoints are then used to calculate the error passed into the PID controllers. 
+
 The location of your nose is used to calculate the error for yaw and vertical movement. In other words, the drone will rotate left/right and move up and down to keep your nose close to the center of the image. The distance between your shoulders and hips are used to calculate the error for forwards/backwards movement. There is an expected shoulder-hip distance that corresponds to the optimal placement of the person in the frame. If the current shoulder-hip distance is too small, the drone will move closer to you to increase that distance (and vice versa).
+
 Commands are then sent back to the drone based on the PID outputs. There is a toggle switch setup so that you can switch between manual control (via keyboard) and autonomy.
 
 
