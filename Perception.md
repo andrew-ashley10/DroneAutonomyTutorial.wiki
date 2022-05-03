@@ -1,6 +1,13 @@
 # Person-Tracking Through Error Calculations on Human Keypoints
 Python script for using a drone to track and follow a person. The drone sends video to your computer, which detects key points of your body. It then sends motion commands, determined through basic PID control, back to the drone in order to keep you well in the frame.
 
+Currently, it is setup to work with the [Tello](https://store.dji.com/product/tello?vid=38421) drone, but it would be pretty easy to setup for any other drone. To do so, all you need to do is change where the video input source is coming from, and change the motion commands to match the drone you are working with. Alternatively, a good exercise would be to set this up as a ROS node that subscribes to an image topic and publishes velocity commands. 
+
+## How it works:
+There are two main processes happening: receiving and processing video input, and sending commands back to the drone. The input is processed to predict the key points of your body using [Posenet](https://blog.tensorflow.org/2018/05/real-time-human-pose-estimation-in.html). These keypoints are then used to calculate the error passed into the PID controllers. The location of your nose is used to calculate the error for yaw and vertical movement, and the distance between your shoulders and hips are used to calculate the error for forwards/backwards movement. Commands are then sent back to the drone based on the PID outputs. There is a toggle switch setup so that you can switch between manual control (via keyboard) and autonomy.
+
+
+
 **The code currently works decently (as shown below) but the PID definitely can still be refined. I am also working on adding more tracking behaviors (for example, detecting when you turn and in what direction so that the drone can match left/right/movement better).**
 
 ## Video Example
@@ -38,9 +45,6 @@ To start the script, run `track_person.py` with admin privileges. The automatic 
 * **W** - move forward
 * **S** - move backward
 * **R** - reset commands (hover/attempt to stay still)
-
-## How it works:
-There are two main processes happening: receiving and processing video input, and sending commands back to the drone. The input is processed to predict the key points of your body, which are used to calculate the error passed into the PID controllers. The location of your nose is used to calculate the error for yaw and vertical movement, and the distance between your shoulders and hips are used to calculate the error for forwards/backwards movement. Commands are then sent back to the drone based on the PID outputs.
 
 
 # Octomap Occupancy Grid Generation
