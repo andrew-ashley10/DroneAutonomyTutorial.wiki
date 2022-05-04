@@ -14,8 +14,10 @@ Follow the instructions [here](http://wiki.ros.org/ROS/Installation)
 
 Download [here](https://ompl.kavrakilab.org/).
 
-### roscpp
 ### rospy
+
+Some methods for installing ROS also install this package. If not, use the command `sudo apt-get install python3-rospy`
+
 ### ros std_msgs
 ### PCL
 ### tflib
