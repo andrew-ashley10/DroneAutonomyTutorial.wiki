@@ -1,4 +1,4 @@
-# How it works
+# Communication with Drone
 The planning, vehicle communication, and vehicle command of this example are handled in a single ROS node.
 
 ## ROS
@@ -47,3 +47,8 @@ https://user-images.githubusercontent.com/71530565/166814087-86fc0ebb-371c-4a7e-
 ## Example of path planned over a forward obstacle:
 ![Example of path planned over a forward obstacle: ](https://user-images.githubusercontent.com/71530565/166816123-9c5aaa7b-0030-4e4b-9b3f-1ef1458325e4.png)
 
+
+
+#Quick Example of ROS Velocity Control
+
+This example code shows a basic ROS node that can be used for subject tracking. The node subscribes to the `/bounding_boxes` topic where any person-detection solution can publish to. The only requirement is that the solution publish the distance of the subject from the center of frame to that topic.
