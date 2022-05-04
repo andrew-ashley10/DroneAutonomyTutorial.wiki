@@ -41,7 +41,7 @@ OMPL is a library that includes many different established planning algorithms a
 
 [OMPL Getting Started Guide from its Developers](https://ompl.kavrakilab.org/OMPL_Primer.pdf)
 
-# Examples
+# Video and Image Examples
 
 Video example of planning system moving to a desired waypoint around a pillar. The column did not render in the gazebo simulation, so it is not visible.<br>
 https://user-images.githubusercontent.com/71530565/166814087-86fc0ebb-371c-4a7e-9270-6c8fb3a12c09.mp4<br>
