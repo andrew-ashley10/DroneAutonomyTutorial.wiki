@@ -1,4 +1,7 @@
-# ROS
+# How it works
+The planning, vehicle communication, and vehicle command of this example are handled in a single ROS node.
+
+## ROS
 
 ## Mavros
 
