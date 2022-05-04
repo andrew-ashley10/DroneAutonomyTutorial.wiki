@@ -84,8 +84,6 @@ This example code shows a basic ROS node that can be used for subject tracking. 
 
 
 
-// #include <core_planning_tutorial/planning_tutorial.h>
-// #include <octomap/octomap.h>
 
 
 using namespace Eigen; 
@@ -104,7 +102,6 @@ ros::Subscriber laser_sub;
 double kPx,kIx,kDx, minx, maxx, dtx, valx= 0; 
 double kPy,kIy,kDy, miny, maxy, dty, valy= 0; 
 
-//should initially set as null? 
 double xError,yError,zError = 0; 
 double oldXError, oldYError, oldZError = 0; 
 
@@ -113,7 +110,6 @@ double oldXError, oldYError, oldZError = 0;
 ros::Time lastTime; 
 
 
-//dt, max, min, kp, kd, ki
 //fix update rate
 PID pidX = PID(0.1, 1, -1, 0.001, 0.0001, 0.0);
 PID pidY = PID(0.1, 1, -1, 0.001, 0.0001, 0.0);
@@ -141,7 +137,6 @@ void boxes_cb(const std_msgs::Float32MultiArray::ConstPtr& msg)
     yError = msg->data[1];
     zError = msg->data[2]; 
 
-    //receiveTime = ros::Time::now(); 
 
     std::cout<<"    X: "<<xError<<"    Y: "<<yError<<std::endl; 
 
@@ -167,7 +162,6 @@ void sendVelocityCommand(double x, double y, double z)
 
     velocity_command_pub.publish(vel_cmd);
 
-    // ros::spinOnce(); 
 }
 
 
@@ -204,7 +198,9 @@ int main(int argc, char **argv)
     boxes_sub = nh.subscribe<std_msgs::Float32MultiArray>("bounding_boxes", 1000, boxes_cb);
     laser_sub = nh.subscribe<std_msgs::Float32MultiArray>("laserSensors", 1000, laser_cb);
 
-
+    ////////////////////////////////////////////////////////////////
+    // Basic Connecting to Drone, from ROS Tutorial
+    ////////////////////////////////////////////////////////////////
 
     //the setpoint publishing rate MUST be faster than 2Hz
     ros::Rate rate(20.0);
@@ -259,7 +255,7 @@ int main(int argc, char **argv)
 
 
         ////////////////////////////////////////////////////////////
-        //main part
+        //Subject Following Part
         ////////////////////////////////////////////////////////////
 
         // cout<<"looping"<<endl;
@@ -278,16 +274,6 @@ int main(int argc, char **argv)
             //point to be wary of,  
             double elapsedTime = ros::Time::now().toSec() - lastTime.toSec();
 
-
-
-            //can just add here for error graph
-            //logfile<<xError<<yError<<zError<<endl; 
-
-
-            // //update pids
-            // double xOut = pidX.calculate(0, xError, elapsedTime);
-            // double yOut = pidY.calculate(0, yError, elapsedTime);
-            // double zOut = pidZ.calculate(0, zError, elapsedTime);
 
             //update pids testing with constant time sending
             double xOut = pidX.calculate(0, xError);
@@ -313,7 +299,6 @@ int main(int argc, char **argv)
        
 
 
-
         // local_pos_pub.publish(pose);
 
         ros::spinOnce();
@@ -322,67 +307,5 @@ int main(int argc, char **argv)
 
     return 0;
 
-
-
-
-//     baseRobot.modeSetting(); 
-
-//     ROS_INFO("Attempted to switch modes");
-
-
-
-//     // baseRobot.arm(); 
-
-
-// // // WAIT FOR RPIC TO COMMAND MISSION START ON COMMAND LINE
-// //     do 
-// //     {
-// //     cout << '\n' << "Press a key to takeoff...";
-// //     } while (cin.get() != '\n');
-
-
-// //     std::cout<<"taking off...";
-// //     //for this experiment: takeoff and THEN start mission
-// //     baseRobot.takeoff();
-// //     // usleep(10000000);
-
-// // //TODO: setup some type of loop to keep watching the person.. maybe add failsafe if feeling adventurous 
-
-// // WAIT FOR RPIC TO COMMAND MISSION START ON COMMAND LINE
-//     do 
-//     {
-//     cout << '\n' << "Press a key to start following...";
-//     } while (cin.get() != '\n');
-
-
-
-// //starts loop for offboard control to follow person
-// // baseRobot.followPerson();
-// bool a = true; 
-// int n = 0; 
-// while(a){
-
-//     ROS_INFO("Sending nextset of commands");
-
-
-//     baseRobot.sendVelocityCommand(10, 0,0);
-
-//     usleep(4000000);
-
-//     baseRobot.sendVelocityCommand(-10,0,0); 
-
-
-//     if(n==10){
-//         a = false; 
-//     }
-//     n++;
-// }
-
-// //demo finished
-//   ROS_INFO("Completed misison...");
-
-
-//     ros::spin(); 
-
-
-}`
+}
+`
