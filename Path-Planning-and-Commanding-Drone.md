@@ -2,7 +2,7 @@
 
 ## Mavros
 
-#Planning
+# Planning
 
 ## Sample vs. Graph Based Planning
 
