@@ -30,6 +30,9 @@ Some methods for installing ROS also install this package. If not, use the comma
 
 ## Sample vs. Graph Based Planning
 
+## How this Example Works
+The example that has been used in this repository uses a RRT* sample-based planner. The node subscribes to a topic that the perception publishes an octomap to. This subscriber constantly updates the node's "current" world map that the RRT* planner uses as an input. A path can be computed once if the environment is static, or can be written to update and "re-plan" the path at a standard rate so that it can respond to the vehicle's movement or movement in the environment. 
+
 ## OMPL
 
 OMPL is a library that includes many different established planning algorithms and the framework to set them up and use these algorithms in your own autonomy code. <br>
