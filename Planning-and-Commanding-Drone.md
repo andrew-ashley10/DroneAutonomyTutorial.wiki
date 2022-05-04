@@ -6,6 +6,13 @@ The planning, vehicle communication, and vehicle command of this example are han
 ## Mavros
 
 ## Full List of Requirements for Node 
+### ROS Melodic/Noetic
+### OMPL
+### roscpp
+### rospy
+### ros std_msgs
+### PCL
+### tflib
 
 # Planning
 
