@@ -13,7 +13,7 @@ The planning, vehicle communication, and vehicle command of this example are han
 
 ## OMPL
 
-[OMPL Overview Resource](https://bitbucket.org/castacks/core_planning_tutorial/raw/c8da578242cf8313aafbb986e5f265a9823ad6c1/doc/planning_presentation.pdf)
+[OMPL Overview Resource](https://bitbucket.org/castacks/core_planning_tutorial/raw/c8da578242cf8313aafbb986e5f265a9823ad6c1/doc/planning_presentation.pdf) (OMPL Specific slides start at 72)
 
 # Video Example
 
