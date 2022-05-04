@@ -1,0 +1,10 @@
+# Download PX4-Autopilot
+If you have not downloaded the PX4 Autopilot software during the setup of the Pixracer r15 described in the hardware section, clone [this repository](https://github.com/PX4/PX4-Autopilot).
+
+#Download Gazebo Simulator
+If running the command `gazebo` in a new terminal does not open a blank simulation window, you must install gazebo.
+Follow the instructions [here](https://dev.px4.io/v1.10_noredirect/en/setup/dev_env_linux_ubuntu.html#sim_nuttx)
+
+# Running Autopilot
+`cd PX4-Autopilot`
+`make px4_sitl gazebo`
