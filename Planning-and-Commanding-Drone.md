@@ -7,7 +7,13 @@ The planning, vehicle communication, and vehicle command of this example are han
 
 ## Full List of Requirements for Node 
 ### ROS Melodic/Noetic
+
+Follow the instructions [here](http://wiki.ros.org/ROS/Installation)
+
 ### OMPL
+
+Download [here](https://ompl.kavrakilab.org/).
+
 ### roscpp
 ### rospy
 ### ros std_msgs
@@ -20,7 +26,11 @@ The planning, vehicle communication, and vehicle command of this example are han
 
 ## OMPL
 
-[OMPL Overview Resource](https://bitbucket.org/castacks/core_planning_tutorial/raw/c8da578242cf8313aafbb986e5f265a9823ad6c1/doc/planning_presentation.pdf) (OMPL Specific slides start at 72)
+OMPL is a library that includes many different established planning algorithms and the framework to set them up and use these algorithms in your own autonomy code. <br>
+
+[OMPL Overview Resource from CMU](https://bitbucket.org/castacks/core_planning_tutorial/raw/c8da578242cf8313aafbb986e5f265a9823ad6c1/doc/planning_presentation.pdf) (OMPL Specific slides start at 72)
+
+[OMPL Getting Started Guide from its Developers](https://ompl.kavrakilab.org/OMPL_Primer.pdf)
 
 # Examples
 
