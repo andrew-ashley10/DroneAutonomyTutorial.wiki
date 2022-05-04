@@ -14,3 +14,6 @@ Follow the instructions [here](https://dev.px4.io/v1.10_noredirect/en/setup/dev_
 run `    roslaunch mavros px4.launch fcu_url:="udp://:14540@localhost:14580"` to launch a mavros node that connects to the simulator. 
 
 If you do not see something similar to the following when you type `rostopic list`, mavros has not connected to the simulator. Check what UDP port that the simulator is using and change the UDP url in the above command.
+
+![Screenshot from 2022-05-04 15-26-06](https://user-images.githubusercontent.com/71530565/166811156-8b0e2d94-917b-4d68-b1de-6c3197f46a0b.png)
+
